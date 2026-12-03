@@ -1,0 +1,6 @@
+{
+  "name": "Zenith Studio",
+  "description": "High-performance 60 FPS graphic design, vector Bezier pen, 3D perspective/mesh warp, and multi-format artboard studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

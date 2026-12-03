@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Zenith Studio</string>
+    <string name="studio_title">ZENITH\nSTUDIO</string>
+    <string name="tab_create_canvas">Create Canvas</string>
+    <string name="tab_previous_projects">Previous Projects</string>
+    <string name="tab_elements">Elements</string>
+    <string name="tab_import_layout">Import Layout</string>
+    <string name="initialize_creative_canvas">INITIALIZE CREATIVE CANVAS</string>
+    <string name="viewport_context_lost_title">Graphics Context Paused</string>
+    <string name="viewport_context_lost_subtitle">Your layers are safe. Tap Recover to restore GPU preview.</string>
+    <string name="viewport_context_recovering_title">Restoring GPU Viewport…</string>
+    <string name="viewport_context_recovering_subtitle">Rebuilding shaders and textures from canonical scene.</string>
+    <string name="viewport_context_recover_action">Recover</string>
+</resources>

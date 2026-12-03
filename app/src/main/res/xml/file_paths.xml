@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="shared_projects" path="shared_projects/" />
+    <cache-path name="cache_root" path="." />
+    <files-path name="imported_archive_assets" path="imported_archive_assets/" />
+    <files-path name="files_root" path="." />
+</paths>
